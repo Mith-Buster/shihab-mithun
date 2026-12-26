@@ -1965,6 +1965,167 @@
       gap: 16px;
     }
 
+    .cred-badge-stage {
+      width: 100%;
+      height: 68px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 14px;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.03);
+      transition: border-color 0.3s ease;
+    }
+
+    .cred-badge-stage.stage-light {
+      background: #faf9f6;
+      padding: 12px 20px;
+    }
+
+    .cred-badge-stage img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      transition: transform 0.4s var(--ease-out-expo);
+    }
+
+    .cred-card:hover .cred-badge-stage {
+      border-color: var(--accent-border);
+    }
+
+    .cred-card:hover .cred-badge-stage img {
+      transform: scale(1.06);
+    }
+
+    /* Google Developer Program Badges Showcase */
+    .gdev-showcase {
+      margin-top: 28px;
+      padding: 26px 28px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .gdev-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .gdev-head-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .gdev-head-sub {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .gdev-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .gdev-badges-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .gdev-badge-card {
+      padding: 16px 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.28s ease, background-color 0.28s ease;
+    }
+
+    html[data-theme="light"] .gdev-badge-card {
+      background: rgba(20, 20, 24, 0.025);
+    }
+
+    .gdev-badge-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-border);
+      background: var(--accent-bg);
+    }
+
+    .gdev-badge-stage {
+      width: 84px;
+      height: 84px;
+      padding: 8px;
+      border-radius: 16px;
+      background: #faf9f6;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .gdev-badge-stage img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      transition: transform 0.4s var(--ease-out-expo);
+    }
+
+    .gdev-badge-card:hover .gdev-badge-stage img {
+      transform: scale(1.07);
+    }
+
+    .gdev-badge-name {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .gdev-badge-date {
+      font-size: 10.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 1080px) {
+      .gdev-badges-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .gdev-badges-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .gdev-showcase {
+        padding: 20px;
+      }
+    }
+
     .cred-card {
       padding: 24px;
       border-radius: var(--radius-lg);
@@ -2581,6 +2742,14 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                 LinkedIn
               </a>
+              <a class="btn" href="https://github.com/Mith-Buster" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                Mith-Buster
+              </a>
+              <a class="btn" href="https://g.dev/smith-buster" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                g.dev/smith-buster
+              </a>
               <button type="button" class="btn" id="heroPrintBtn">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
                 Save PDF
@@ -2616,6 +2785,20 @@
                 <div class="contact-row-main">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                   <span class="contact-row-text">linkedin.com/in/shihab-mithun</span>
+                </div>
+                <span class="contact-row-tag">OPEN</span>
+              </a>
+              <a class="contact-row" href="https://github.com/Mith-Buster" target="_blank" rel="noopener noreferrer">
+                <div class="contact-row-main">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  <span class="contact-row-text">github.com/Mith-Buster</span>
+                </div>
+                <span class="contact-row-tag">OPEN</span>
+              </a>
+              <a class="contact-row" href="https://g.dev/smith-buster" target="_blank" rel="noopener noreferrer">
+                <div class="contact-row-main">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  <span class="contact-row-text">g.dev/smith-buster</span>
                 </div>
                 <span class="contact-row-tag">OPEN</span>
               </a>
@@ -2792,6 +2975,20 @@
         </div>
 
         <div class="creds-grid" id="credsGrid"></div>
+
+        <div class="gdev-showcase spotlight-card reveal">
+          <div class="gdev-head">
+            <div>
+              <h3 class="gdev-head-title">Google Developer Program · Earned Badges</h3>
+              <p class="gdev-head-sub">Verified community, Gemini AI, Cloud &amp; developer badges from g.dev/smith-buster</p>
+            </div>
+            <div class="gdev-links">
+              <a class="btn" href="https://g.dev/smith-buster" target="_blank" rel="noopener noreferrer">g.dev/smith-buster ↗</a>
+              <a class="btn" href="https://github.com/Mith-Buster" target="_blank" rel="noopener noreferrer">GitHub: Mith-Buster ↗</a>
+            </div>
+          </div>
+          <div class="gdev-badges-grid" id="gdevBadgesGrid"></div>
+        </div>
       </div>
     </section>
 
@@ -2815,11 +3012,13 @@
     <div class="container footer-inner">
       <div>
         <h3 class="footer-title">Let’s build the next <em>defining</em> campaign.</h3>
-        <p class="footer-meta">Shihab Islam Mithun · Dhaka, Bangladesh · +880 1716 864 468 · shihab.mithun@live.com</p>
+        <p class="footer-meta">Shihab Islam Mithun · Dhaka, Bangladesh · +880 1716 864 468 · shihab.mithun@live.com · GitHub: Mith-Buster</p>
       </div>
       <div class="footer-links">
         <button type="button" class="btn" data-copy="shihab.mithun@live.com" data-label="Email copied">Copy Email</button>
         <a class="btn" href="https://linkedin.com/in/shihab-mithun" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/Mith-Buster" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://g.dev/smith-buster" target="_blank" rel="noopener noreferrer">g.dev</a>
         <a class="btn" href="#top" aria-label="Back to top">
           Top
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m18 15-6-6-6 6"/></svg>
@@ -2922,10 +3121,10 @@
           id: "exp-gameplay",
           role: "Consultant",
           org: "GamePlay Pvt. Ltd.",
-          date: "Feb 2026 — Jun 2026",
+          date: "Feb 2026 — Present",
           category: "advisory",
           categoryLabel: "Advisory",
-          current: false,
+          current: true,
           bullets: [
             "Strategic organizer for the Embassy Cup Football Fest across six consecutive years, driving international participation and partner expansion.",
             "Planned and pitched a strategic collaboration with Red Bull for its Sports Diplomacy project through Harvard Projects for International Relations 2026, organized by Harvard University."
@@ -2943,7 +3142,7 @@
           current: false,
           bullets: [
             "Designed and led a multi-channel marketing campaign for Savoy Ice Cream, delivering 13% sales growth.",
-            "Led end-to-end planning and execution for Shopnodhora 'Plot Farming' (multiple Grand Prix awards) and 'TileChalk' by DBL Ceramics (Spikes Asia 2026 shortlist).",
+            "Led end-to-end planning and execution for Shopnodhora ‘Plot Farming’ (multiple Grand Prix awards) and ‘TileChalk’ by DBL Ceramics (Spikes Asia 2026 shortlist).",
             "Directed integrated digital and traditional campaigns for Mutual Trust Bank, BRAC Bank, and Savoy Ice Cream against measurable KPIs."
           ],
           clientsLabel: "Key Clients",
@@ -3003,7 +3202,8 @@
         {
           id: "camp-plot-farming",
           index: "01",
-          title: "Shopnodhora 'Plot Farming'",
+          title: "Shopnodhora ‘Plot Farming’",
+          displayTitle: "Shopnodhora\n‘Plot Farming’",
           category: "award",
           categoryLabel: "Cannes Contender",
           featured: true,
@@ -3012,7 +3212,7 @@
           press: "Featured in Campaign Brief Asia as a Bangladesh Cannes contender",
           excerpt: "Featured in Campaign Brief Asia as a Bangladesh Cannes contender; multi-award winner at Mad Stars, Commward, and AdForum PHNX for sustainability and brand experience.",
           bullets: [
-            "Led end-to-end planning and execution of Shopnodhora 'Plot Farming'.",
+            "Led end-to-end planning and execution of Shopnodhora ‘Plot Farming’.",
             "Featured in Campaign Brief Asia as a Bangladesh Cannes contender; multi-award winner at Mad Stars, Commward, and AdForum PHNX for sustainability and brand experience."
           ],
           awards: [
@@ -3042,16 +3242,16 @@
         {
           id: "camp-gpay",
           index: "03",
-          title: "gpay (grameenpay) PSP Brand Launch",
+          title: "gpay (PSP - Payment Solution Provider) Brand Launch",
           category: "national",
           categoryLabel: "PSP Brand Launch",
           featured: false,
           expId: "exp-scorecard",
           roleContext: "Associate Account Director · Scorecard Ltd.",
           press: null,
-          excerpt: "Leading brand communications, TVC coordination, digital content strategy, and campaign rollout for Bangladesh's gpay Payment Solution Provider (PSP) brand.",
+          excerpt: "Leading brand communications, TVC coordination, digital content strategy, and campaign rollout for Bangladesh's gpay (grameenpay) Payment Solution Provider (PSP) brand.",
           bullets: [
-            "Leading brand communications, TVC coordination, digital content strategy, and campaign rollout for Bangladesh's gpay Payment Solution Provider (PSP) brand."
+            "Leading brand communications, TVC coordination, digital content strategy, and campaign rollout for Bangladesh's gpay (grameenpay) Payment Solution Provider (PSP) brand."
           ],
           awards: []
         },
@@ -3059,6 +3259,7 @@
           id: "camp-nagad",
           index: "04",
           title: "Nagad National Launch",
+          displayTitle: "Nagad\nNational Launch",
           category: "national",
           categoryLabel: "National Launch",
           featured: false,
@@ -3091,6 +3292,7 @@
           id: "camp-polar",
           index: "06",
           title: "Polar Ice Cream & FMCG Launches",
+          displayTitle: "Polar Ice Cream\n& FMCG Launches",
           category: "fmcg",
           categoryLabel: "FMCG Portfolio",
           featured: false,
@@ -3244,43 +3446,64 @@
           title: "Microsoft 365 Copilot Use Cases",
           detail: "Applied Copilot workflows across administration, automation, and analytics.",
           tags: ["SysAdmin", "Automation", "GenAI", "Data"],
-          category: "ai"
+          category: "ai",
+          badge: "assets/badges/ms-copilot.svg",
+          badgeStage: ""
         },
         {
           issuer: "Microsoft",
           title: "AI-Assisted Development",
           detail: "Modern workflow automation accelerated with AI coding assistants.",
           tags: ["Workflow Automation", "GitHub Copilot"],
-          category: "ai"
+          category: "ai",
+          badge: "assets/badges/ms-ai-dev.svg",
+          badgeStage: ""
         },
         {
           issuer: "BRAND24",
           title: "Media Monitoring Expert",
           detail: "Social Listening certification covering brand sentiment and media tracking.",
           tags: ["Social Listening"],
-          category: "ai"
+          category: "ai",
+          badge: "assets/badges/brand24.webp",
+          badgeStage: "stage-light"
         },
         {
           issuer: "CILT · United International University",
           title: "PG Diploma, Logistics & Supply Chain",
           detail: "Bangladesh",
           tags: ["Postgraduate Diploma", "Supply Chain"],
-          category: "academic"
+          category: "academic",
+          badge: null,
+          badgeStage: ""
         },
         {
           issuer: "Australian Centre for Energy & Process Training",
           title: "Cert IV, Process Plant Technology",
           detail: "Perth, Western Australia",
           tags: ["International Certification", "Operations"],
-          category: "academic"
+          category: "academic",
+          badge: null,
+          badgeStage: ""
         },
         {
           issuer: "Southern University, Bangladesh",
           title: "B.Sc. Electrical & Electronics Eng.",
           detail: "Bangladesh",
           tags: ["Bachelor of Science", "Engineering"],
-          category: "academic"
+          category: "academic",
+          badge: null,
+          badgeStage: ""
         }
+      ];
+
+      const GDEV_BADGES = [
+        { name: "Google Developer Program Premium Tier", date: "Aug 1, 2026", src: "assets/badges/gdev-premium.svg" },
+        { name: "Gemini Agent Ready", date: "Dec 25, 2026", src: "assets/badges/gdev-gemini.svg" },
+        { name: "Google Cloud & NVIDIA Community", date: "Dec 25, 2026", src: "assets/badges/gdev-nvidia.svg" },
+        { name: "Google Maps Platform Innovators", date: "Dec 25, 2026", src: "assets/badges/gdev-maps.svg" },
+        { name: "Flutter Developer Community", date: "Dec 25, 2026", src: "assets/badges/gdev-flutter.svg" },
+        { name: "Google Developer Group Discovery", date: "Dec 25, 2026", src: "assets/badges/gdev-gdg.svg" }
       ];
 
       const REFERENCES = [
@@ -3333,9 +3556,8 @@
 
       /* Longest-match-first single-pass brand highlighter for plain text */
       const BRAND_MATCH_RULES = [
-        ["Shopnodhora PLOT FARMING", "plot-farming"],
-        ["Shopnodhora 'Plot Farming'", "plot-farming"],
-        ["'Plot Farming'", "plot-farming"],
+        ["Plot Farming", "plot-farming"],
+        ["Shopnodhora", "plot-farming"],
         ["gpay (grameenpay)", "gpay"],
         ["Harvard Projects for International Relations 2026", "harvard-hpir"],
         ["Harvard HPIR 2026", "harvard-hpir"],
@@ -3644,7 +3866,7 @@
               <span class="badge ${camp.featured ? "badge-accent" : ""}">${camp.categoryLabel}</span>
               <span class="campaign-index">${camp.index} / 06</span>
             </div>
-            <h3 class="campaign-title">${highlightBrands(camp.title)}</h3>
+            <h3 class="campaign-title">${highlightBrands(camp.displayTitle || camp.title).replace(/\n/g, "<br>")}</h3>
             ${camp.press ? `<p class="campaign-press">${camp.press}</p>` : ""}
             <p class="campaign-excerpt">${highlightBrands(camp.excerpt)}</p>
           </div>
@@ -3803,6 +4025,7 @@
       credsGrid.innerHTML = CREDENTIALS.map((c, idx) => `
         <article class="cred-card spotlight-card reveal reveal-delay-${(idx % 3) + 1}" data-category="${c.category}">
           <div>
+            ${c.badge ? `<div class="cred-badge-stage ${c.badgeStage}"><img src="${c.badge}" alt="${c.title} badge" decoding="async" /></div>` : ""}
             <div class="cred-issuer">${c.issuer}</div>
             <h3 class="cred-title">${c.title}</h3>
             <p class="cred-detail">${c.detail}</p>
@@ -3812,6 +4035,20 @@
           </div>
         </article>
       `).join("");
+
+      // 8b. Google Developer Program Badges Grid
+      const gdevBadgesGrid = document.getElementById("gdevBadgesGrid");
+      if (gdevBadgesGrid) {
+        gdevBadgesGrid.innerHTML = GDEV_BADGES.map((b) => `
+          <a class="gdev-badge-card" href="https://g.dev/smith-buster" target="_blank" rel="noopener noreferrer" title="${b.name} (${b.date})">
+            <div class="gdev-badge-stage">
+              <img src="${b.src}" alt="${b.name}" decoding="async" />
+            </div>
+            <div class="gdev-badge-name">${b.name}</div>
+            <div class="gdev-badge-date">${b.date}</div>
+          </a>
+        `).join("");
+      }
 
       // 9. References Grid
       document.getElementById("refsGrid").innerHTML = REFERENCES.map((r, idx) => `
@@ -3941,6 +4178,8 @@
       const PALETTE_ITEMS = [
         { label: "Copy Email (shihab.mithun@live.com)", group: "Action", run: () => copyText("shihab.mithun@live.com", "Email copied") },
         { label: "Copy Phone (+880 1716 864 468)", group: "Action", run: () => copyText("+880 1716 864 468", "Phone number copied") },
+        { label: "Open GitHub (Mith-Buster)", group: "Profile", run: () => window.open("https://github.com/Mith-Buster", "_blank", "noopener") },
+        { label: "Open Google Developer Profile (g.dev/smith-buster)", group: "Profile", run: () => window.open("https://g.dev/smith-buster", "_blank", "noopener") },
         { label: "Toggle Dark / Light Theme", group: "Action", run: toggleTheme },
         { label: "Print / Save as PDF", group: "Action", run: () => window.print() },
         { label: "Work Experience", group: "Section", run: () => document.getElementById("experience").scrollIntoView({ behavior: "smooth" }) },
